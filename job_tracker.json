@@ -1,0 +1,265 @@
+{
+  "profile": {
+    "name": "Bhavya Bansal",
+    "title": "Senior Product Manager",
+    "location": "Austin, TX",
+    "preferred_locations": ["Austin, TX", "New York, NY", "San Francisco, CA"],
+    "visa": "H1B",
+    "min_salary": 180000,
+    "specialization": ["GenAI", "Agentic AI", "RAG", "LLM", "B2C Marketplace", "Fintech"],
+    "years_experience": 7
+  },
+  "tiers": {
+    "tier_1": "Top-tier companies (Meta, Google, OpenAI, Anthropic, Microsoft, Apple, Amazon) — highest comp, most competitive",
+    "tier_2": "Mid-tier companies (Intuit, Walmart, Salesforce, Plaid, Scale AI, Stripe, DoorDash) — great comp, moderate competition",
+    "tier_3": "Growth/accessible companies (LendingClub, Natera, Lithic, GE Vernova, etc.) — competitive, higher interview success rate"
+  },
+  "jobs": [
+    {
+      "id": "JOB_001",
+      "date_presented": "2026-05-03",
+      "tier": 1,
+      "company": "Google",
+      "title": "Senior Product Manager, Generative AI Media, Cloud AI",
+      "location": "Multiple US locations incl. Austin TX",
+      "comp": "$192,000 - $278,000 + bonus + equity",
+      "link": "https://careers.google.com/jobs/results/136127430132671174-senior-product-manager/",
+      "status": "presented",
+      "notes": "Strong match: RAG, GenAI, LLM platform experience directly relevant"
+    },
+    {
+      "id": "JOB_002",
+      "date_presented": "2026-05-03",
+      "tier": 1,
+      "company": "Google",
+      "title": "Senior Product Manager, AI/ML, Google Global Network",
+      "location": "Addison, TX (near Dallas/Austin area)",
+      "comp": "$183,000 - $271,000 + bonus + equity",
+      "link": "https://careers.google.com/jobs/results/87541541114913478-senior-product-manager/",
+      "status": "presented",
+      "notes": "Texas location is a plus; AI/ML infra PM — Bhavya's AI product depth is relevant"
+    },
+    {
+      "id": "JOB_003",
+      "date_presented": "2026-05-03",
+      "tier": 1,
+      "company": "Meta",
+      "title": "Product Manager, Enterprise AI",
+      "location": "Austin, TX / NYC",
+      "comp": "~$250,000 - $350,000+ TTC",
+      "link": "https://www.metacareers.com/jobs/2508796622812445/",
+      "status": "presented",
+      "notes": "Leads GenAI experience for enterprise employees; GenAI platform PM — great alignment"
+    },
+    {
+      "id": "JOB_004",
+      "date_presented": "2026-05-03",
+      "tier": 1,
+      "company": "Meta",
+      "title": "Product Manager, Business AI",
+      "location": "Austin, TX / NYC",
+      "comp": "~$220,000 - $330,000+ TTC",
+      "link": "https://www.metacareers.com/profile/job_details/1575576557006000",
+      "status": "presented",
+      "notes": "B2B AI PM with data platform focus; Bhavya's Udaan B2B + AI background relevant"
+    },
+    {
+      "id": "JOB_005",
+      "date_presented": "2026-05-03",
+      "tier": 1,
+      "company": "Microsoft",
+      "title": "Senior Product Manager, Copilot AI",
+      "location": "Remote/US (hybrid)",
+      "comp": "~$180,000 - $280,000 TTC",
+      "link": "https://microsoft.ai/job/senior-product-manager-copilot-ai/",
+      "status": "presented",
+      "notes": "Requires LLM API, RAG, agentic AI experience — exact match to Bhavya's Credible work"
+    },
+    {
+      "id": "JOB_006",
+      "date_presented": "2026-05-03",
+      "tier": 1,
+      "company": "Anthropic",
+      "title": "Senior Product Manager, Education Labs",
+      "location": "San Francisco, CA",
+      "comp": "~$200,000 - $300,000+ TTC",
+      "link": "https://job-boards.greenhouse.io/anthropic/jobs/5183006008",
+      "status": "presented",
+      "notes": "0-to-1 AI product, hands-on IC PM — Bhavya's product + AI technical depth is a strong fit"
+    },
+    {
+      "id": "JOB_007",
+      "date_presented": "2026-05-03",
+      "tier": 2,
+      "company": "Intuit",
+      "title": "Senior Staff Product Manager, AI-Native Core Platform",
+      "location": "Mountain View, CA (SF Bay Area)",
+      "comp": "~$220,000 - $300,000 TTC",
+      "link": "https://jobs.intuit.com/job/mountain-view/senior-staff-product-manager-ai-native-core-platform/27595/70978980352",
+      "status": "presented",
+      "notes": "AI-native platform PM for TurboTax/QuickBooks; Bhavya's agentic AI + data platform skills align"
+    },
+    {
+      "id": "JOB_008",
+      "date_presented": "2026-05-03",
+      "tier": 2,
+      "company": "Intuit",
+      "title": "Staff Product Manager, AI Powered Tax",
+      "location": "Mountain View, CA",
+      "comp": "~$200,000 - $270,000 TTC",
+      "link": "https://jobs.intuit.com/job/mountain-view/staff-product-manager-ai-powered-tax/27595/87369449920",
+      "status": "presented",
+      "notes": "5+ yrs GenAI/ML product required; Bhavya's 7 yrs + RAG assistant + LLM work is strong match"
+    },
+    {
+      "id": "JOB_009",
+      "date_presented": "2026-05-03",
+      "tier": 2,
+      "company": "Walmart Connect",
+      "title": "Staff Product Manager, ML/AI (Ad Relevancy)",
+      "location": "San Bruno, CA / Hoboken, NJ",
+      "comp": "~$180,000 - $250,000 TTC",
+      "link": "https://careers.walmart.com/us/jobs/WD2242213-usa-staff-product-manager-ml-ai-walmart-connect",
+      "status": "presented",
+      "notes": "Recommendation system + ML/AI ads PM; Bhavya's XGBoost + recommendation model experience"
+    },
+    {
+      "id": "JOB_010",
+      "date_presented": "2026-05-03",
+      "tier": 2,
+      "company": "Salesforce",
+      "title": "Product Manager, AI Agents & Enterprise Search",
+      "location": "San Francisco, CA / Seattle, WA",
+      "comp": "~$180,000 - $260,000 TTC",
+      "link": "https://careers.salesforce.com/en/jobs/jr336692/product-manager/",
+      "status": "presented",
+      "notes": "AI Agents product for Data 360; Bhavya's agentic AI product at Credible is highly relevant"
+    },
+    {
+      "id": "JOB_011",
+      "date_presented": "2026-05-03",
+      "tier": 2,
+      "company": "Plaid",
+      "title": "Senior Product Manager",
+      "location": "San Francisco, CA",
+      "comp": "~$200,000 - $280,000 TTC",
+      "link": "https://plaid.com/careers/openings/product/san-francisco/senior-product-manager/",
+      "status": "presented",
+      "notes": "Fintech API platform PM; Bhavya's REST API experience + fintech/marketplace background fits"
+    },
+    {
+      "id": "JOB_012",
+      "date_presented": "2026-05-03",
+      "tier": 2,
+      "company": "Plaid",
+      "title": "Staff Product Manager, AI Foundations",
+      "location": "San Francisco, CA",
+      "comp": "$207,600 - $306,600/yr + equity",
+      "link": "https://plaid.com/careers/openings/product/san-francisco/staff-product-manager-ai-foundations/",
+      "status": "presented",
+      "notes": "Building AI foundations at a leading fintech; RAG + AI platform experience directly applicable"
+    },
+    {
+      "id": "JOB_013",
+      "date_presented": "2026-05-03",
+      "tier": 2,
+      "company": "Scale AI",
+      "title": "Product Manager, Gen AI Platform",
+      "location": "New York, NY / San Francisco, CA",
+      "comp": "~$180,000 - $280,000 TTC",
+      "link": "https://job-boards.greenhouse.io/scaleai/jobs/4675842005",
+      "status": "presented",
+      "notes": "Two-sided marketplace PM for AI data labeling; Bhavya's marketplace + GenAI platform background"
+    },
+    {
+      "id": "JOB_014",
+      "date_presented": "2026-05-03",
+      "tier": 3,
+      "company": "LendingClub",
+      "title": "Senior Product Manager, Applied AI",
+      "location": "San Francisco, CA",
+      "comp": "$175,000 - $205,000 base",
+      "link": "https://www.indeed.com/viewjob?jk=0402cb5960fba6ef",
+      "status": "presented",
+      "notes": "Fintech PM turning AI into business advantage; perfect match — lending + AI + marketplace experience"
+    },
+    {
+      "id": "JOB_015",
+      "date_presented": "2026-05-03",
+      "tier": 3,
+      "company": "Natera",
+      "title": "Senior Product Manager, AI & Data",
+      "location": "Austin, TX",
+      "comp": "~$170,000 - $220,000 TTC",
+      "link": "https://job-boards.greenhouse.io/natera/jobs/5850674004",
+      "status": "presented",
+      "notes": "Austin-based, AI + RAG + agentic workflows PM; Bhavya's RAG/agentic AI experience is direct match"
+    },
+    {
+      "id": "JOB_016",
+      "date_presented": "2026-05-03",
+      "tier": 3,
+      "company": "Lithic",
+      "title": "Senior Product Manager, AI, Data and Reporting",
+      "location": "New York, NY / San Francisco, CA",
+      "comp": "~$170,000 - $220,000 TTC",
+      "link": "https://job-boards.greenhouse.io/lithic/jobs/5620504004",
+      "status": "presented",
+      "notes": "Card issuing fintech; data products + API experience needed — Bhavya's Express Scripts + Udaan API work"
+    },
+    {
+      "id": "JOB_017",
+      "date_presented": "2026-05-03",
+      "tier": 3,
+      "company": "SecurityScorecard",
+      "title": "Senior Product Manager, AI",
+      "location": "New York, NY / Remote",
+      "comp": "~$160,000 - $210,000 TTC",
+      "link": "https://job-boards.greenhouse.io/securityscorecard/jobs/7782217",
+      "status": "presented",
+      "notes": "AI PM for security platform; stretch into new domain but strong AI product skills transfer"
+    },
+    {
+      "id": "JOB_018",
+      "date_presented": "2026-05-03",
+      "tier": 3,
+      "company": "GE Vernova",
+      "title": "Senior Product Manager, GenAI",
+      "location": "Remote (US)",
+      "comp": "~$150,000 - $200,000 TTC",
+      "link": "https://careers.gevernova.com/senior-product-manager-genai/job/R5031052",
+      "status": "presented",
+      "notes": "GenAI PM for industrial/energy company; accessible + remote, GenAI skills transfer well"
+    },
+    {
+      "id": "JOB_019",
+      "date_presented": "2026-05-03",
+      "tier": 3,
+      "company": "Sydecar",
+      "title": "Senior Product Manager",
+      "location": "New York, NY",
+      "comp": "$180,000 - $200,000 base",
+      "link": "https://to.indeed.com/aa9qrbx2tml2",
+      "status": "presented",
+      "notes": "Fintech/investment platform startup; NYC-based, accessible SPM role for candidate with Bhavya's background"
+    },
+    {
+      "id": "JOB_020",
+      "date_presented": "2026-05-03",
+      "tier": 3,
+      "company": "Sixth Street",
+      "title": "Senior Product Management Associate, Generative AI Solutions",
+      "location": "New York, NY / San Francisco, CA",
+      "comp": "~$180,000 - $240,000 TTC",
+      "link": "https://job-boards.greenhouse.io/sixthstreet/jobs/7349132003",
+      "status": "presented",
+      "notes": "Investment firm building GenAI tools; Financial Services + GenAI PM — Bhavya's fintech + AI is strong fit"
+    }
+  ],
+  "sessions": [
+    {
+      "date": "2026-05-03",
+      "jobs_presented": ["JOB_001","JOB_002","JOB_003","JOB_004","JOB_005","JOB_006","JOB_007","JOB_008","JOB_009","JOB_010","JOB_011","JOB_012","JOB_013","JOB_014","JOB_015","JOB_016","JOB_017","JOB_018","JOB_019","JOB_020"]
+    }
+  ]
+}
