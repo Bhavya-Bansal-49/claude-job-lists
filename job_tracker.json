@@ -1,0 +1,260 @@
+{
+  "profile": {
+    "name": "Bhavya Bansal",
+    "title": "Senior Product Manager",
+    "min_salary": 180000,
+    "preferred_locations": ["Austin, TX"],
+    "open_locations": ["New York, NY", "San Francisco, CA"],
+    "last_updated": "2026-05-18"
+  },
+  "applied": [],
+  "ignored": [],
+  "batches": [
+    {
+      "date": "2026-05-18",
+      "batch_number": 1,
+      "jobs": [
+        {
+          "id": "JOB_759",
+          "title": "Product Manager",
+          "company": "Meta",
+          "location": "New York, NY",
+          "compensation": "$205,000 - $277,000/yr",
+          "tier": 1,
+          "difficulty": "Very High",
+          "posted": "2026-02-17",
+          "url": "https://to.indeed.com/aazzfqyqy4dk",
+          "notes": "FAANG, NYC. Strong brand. Highly competitive."
+        },
+        {
+          "id": "JOB_774",
+          "title": "Sr. Product Manager, Technical, AWS Geospatial",
+          "company": "Amazon Web Services",
+          "location": "Austin, TX",
+          "compensation": "$152,200 - $205,900/yr",
+          "tier": 1,
+          "difficulty": "Very High",
+          "posted": "2026-03-06",
+          "url": "https://to.indeed.com/aam87ncb4z9r",
+          "notes": "AWS Austin. Technical PM role. Engineering background is an asset."
+        },
+        {
+          "id": "JOB_775",
+          "title": "Sr. Product Manager, Technical, GP Tech Product",
+          "company": "Amazon.com",
+          "location": "Austin, TX",
+          "compensation": "$151,200 - $204,600/yr",
+          "tier": 1,
+          "difficulty": "Very High",
+          "posted": "2026-04-08",
+          "url": "https://to.indeed.com/aacmk98hcsc6",
+          "notes": "Amazon Austin. Technical PM, B.E. background helps."
+        },
+        {
+          "id": "JOB_776",
+          "title": "Sr. Product Manager - Tech, Enterprise Security Products",
+          "company": "Amazon.com",
+          "location": "Austin, TX",
+          "compensation": "$151,200 - $204,600/yr",
+          "tier": 1,
+          "difficulty": "Very High",
+          "posted": "2026-04-06",
+          "url": "https://to.indeed.com/aawbnyy79kl2",
+          "notes": "Amazon Austin. Enterprise security - good fit given enterprise BA background."
+        },
+        {
+          "id": "JOB_736",
+          "title": "Senior Product Manager, NVCF - Platform and Developer Experience",
+          "company": "NVIDIA",
+          "location": "Austin, TX",
+          "compensation": "$148,000 - $224,250/yr",
+          "tier": 1,
+          "difficulty": "High",
+          "posted": "2026-05-18",
+          "url": "https://to.indeed.com/aabrm7svlc8b",
+          "notes": "NVIDIA Austin. Posted today. Platform/DevEx PM - engineering background strong fit."
+        },
+        {
+          "id": "JOB_738",
+          "title": "Sr Director, Product Management, Revolving Credit",
+          "company": "PayPal",
+          "location": "Austin, TX",
+          "compensation": "$209,000 - $359,150/yr",
+          "tier": 2,
+          "difficulty": "High",
+          "posted": "2026-04-17",
+          "url": "https://to.indeed.com/aadr2qtx9w8m",
+          "notes": "PayPal Austin. Director-level stretch. Excellent comp. Fintech/payments."
+        },
+        {
+          "id": "JOB_734",
+          "title": "Lead Product Manager",
+          "company": "PayPal",
+          "location": "Austin, TX",
+          "compensation": "$160,500 - $262,350/yr",
+          "tier": 2,
+          "difficulty": "Medium-High",
+          "posted": "2026-04-08",
+          "url": "https://to.indeed.com/aak7ybbqsnrx",
+          "notes": "PayPal Austin. Lead PM - strong match for Senior PM background."
+        },
+        {
+          "id": "JOB_760",
+          "title": "Senior Product Manager - Autonomous Experience",
+          "company": "Uber",
+          "location": "New York, NY",
+          "compensation": "$190,000 - $211,000/yr",
+          "tier": 2,
+          "difficulty": "Medium-High",
+          "posted": "2026-03-10",
+          "url": "https://to.indeed.com/aalb7lqx7vyd",
+          "notes": "Uber NYC. Autonomous/future-of-mobility focus. Strong PM brand."
+        },
+        {
+          "id": "JOB_756",
+          "title": "Director, CRM Product Owner",
+          "company": "Novartis",
+          "location": "East Hanover, NJ",
+          "compensation": "$185,500 - $344,500/yr",
+          "tier": 2,
+          "difficulty": "Medium",
+          "posted": "2026-05-08",
+          "url": "https://to.indeed.com/aazxt26sr8fk",
+          "notes": "Novartis NJ (near NYC). CRM - excellent fit given Salesforce BA background."
+        },
+        {
+          "id": "JOB_763",
+          "title": "Senior Lead Product Manager",
+          "company": "ADP",
+          "location": "Roseland, NJ",
+          "compensation": "$169,541 - $255,600/yr",
+          "tier": 2,
+          "difficulty": "Medium",
+          "posted": "2026-04-20",
+          "url": "https://to.indeed.com/aalwb2hz6bpf",
+          "notes": "ADP NJ (near NYC). HR/payroll SaaS - B2B enterprise experience fits well."
+        },
+        {
+          "id": "JOB_789",
+          "title": "Product Manager, International Growth",
+          "company": "Whatnot",
+          "location": "Seattle, WA",
+          "compensation": "$225,000 - $325,000/yr",
+          "tier": 2,
+          "difficulty": "Medium-High",
+          "posted": "2026-03-20",
+          "url": "https://to.indeed.com/aakkhjdnnnvq",
+          "notes": "Whatnot Seattle. High-growth marketplace. Exceptional comp. Note: Seattle, not preferred."
+        },
+        {
+          "id": "JOB_790",
+          "title": "Principal Product Manager",
+          "company": "SurveyMonkey",
+          "location": "San Mateo, CA",
+          "compensation": "$208,250 - $269,500/yr",
+          "tier": 2,
+          "difficulty": "Medium",
+          "posted": "2026-04-28",
+          "url": "https://to.indeed.com/aa2jxjcsknpg",
+          "notes": "SurveyMonkey SF area. Enterprise SaaS - strong match for enterprise BA background."
+        },
+        {
+          "id": "JOB_757",
+          "title": "Vice President, CRM Product Management Lead",
+          "company": "Novartis",
+          "location": "East Hanover, NJ",
+          "compensation": "$261,100 - $484,900/yr",
+          "tier": 2,
+          "difficulty": "High",
+          "posted": "2026-03-01",
+          "url": "https://to.indeed.com/aaznjpjnl2h8",
+          "notes": "Novartis NJ. VP/stretch role. Exceptional comp. CRM expertise is a direct match."
+        },
+        {
+          "id": "JOB_761",
+          "title": "Head of Product",
+          "company": "Somethings",
+          "location": "New York, NY",
+          "compensation": "$200,000 - $235,000/yr",
+          "tier": 3,
+          "difficulty": "Medium",
+          "posted": "2026-04-06",
+          "url": "https://to.indeed.com/aa4wgm4kltb8",
+          "notes": "Somethings NYC startup. Head of Product - leadership opportunity. More attainable."
+        },
+        {
+          "id": "JOB_777",
+          "title": "Sr. Supply Chain Product Manager, New Product Introductions",
+          "company": "Amazon.com",
+          "location": "Austin, TX",
+          "compensation": "$147,900 - $200,100/yr",
+          "tier": 1,
+          "difficulty": "High",
+          "posted": "2026-04-21",
+          "url": "https://to.indeed.com/aazmshtwnrcs",
+          "notes": "Amazon Austin. Supply chain angle. Austin location is a plus."
+        },
+        {
+          "id": "JOB_735",
+          "title": "Staff Product Manager, Enterprise Business Applications (Hybrid)",
+          "company": "Weedmaps",
+          "location": "Austin, TX",
+          "compensation": "$177,441 - $193,800/yr",
+          "tier": 3,
+          "difficulty": "Low-Medium",
+          "posted": "2026-03-31",
+          "url": "https://to.indeed.com/aaxbzkbpmmgd",
+          "notes": "Weedmaps Austin. Enterprise apps - directly matches Salesforce/BA background. Attainable."
+        },
+        {
+          "id": "JOB_791",
+          "title": "Sr. Product Manager",
+          "company": "Finalis",
+          "location": "San Francisco, CA",
+          "compensation": "$137,345 - $198,199/yr",
+          "tier": 3,
+          "difficulty": "Low-Medium",
+          "posted": "2026-04-06",
+          "url": "https://to.indeed.com/aaztd4t4x4rs",
+          "notes": "Finalis SF. Fintech/investment banking SaaS. Engineering background is an asset. Comp slightly below target."
+        },
+        {
+          "id": "JOB_744",
+          "title": "Agent Product Manager",
+          "company": "KASTLE",
+          "location": "San Francisco, CA",
+          "compensation": "$140,000 - $180,000/yr",
+          "tier": 3,
+          "difficulty": "Low-Medium",
+          "posted": "2026-02-23",
+          "url": "https://to.indeed.com/aadyftff8dnx",
+          "notes": "KASTLE SF. AI agent focus. Growing space. Comp at lower end - worth exploring."
+        },
+        {
+          "id": "JOB_793",
+          "title": "Senior Product Manager, Data",
+          "company": "Lark Health",
+          "location": "Mountain View, CA",
+          "compensation": "$128,600 - $194,800/yr",
+          "tier": 3,
+          "difficulty": "Low-Medium",
+          "posted": "2026-04-06",
+          "url": "https://to.indeed.com/aa9rryqfrlyx",
+          "notes": "Lark Health SF area. Health-tech/data PM. Engineering background is strong fit."
+        },
+        {
+          "id": "JOB_762",
+          "title": "Product Manager - AI and Finance",
+          "company": "Hire Orbitt",
+          "location": "New York, NY",
+          "compensation": "$100,000 - $175,000/yr",
+          "tier": 3,
+          "difficulty": "Low",
+          "posted": "2026-04-21",
+          "url": "https://to.indeed.com/aabtbxvq7mfc",
+          "notes": "Hire Orbitt NYC. AI + Finance intersection. Comp below target but good skill alignment."
+        }
+      ]
+    }
+  ]
+}
