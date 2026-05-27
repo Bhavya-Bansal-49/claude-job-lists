@@ -1,0 +1,23 @@
+{
+  "profile": {
+    "name": "Bhavya Bansal",
+    "title": "Senior Product Manager",
+    "email": "bhavyabansalai@gmail.com",
+    "location": "Austin, TX",
+    "visa": "H1B",
+    "min_salary": 180000,
+    "preferred_locations": ["Austin, TX"],
+    "open_to": ["New York, NY", "San Francisco, CA", "Remote"],
+    "strengths": ["GenAI", "Agentic AI", "RAG", "LLM", "B2C Marketplace", "Fintech", "Product-Led Growth", "NLP", "ML/Data Science"]
+  },
+  "applied": [],
+  "ignored": [],
+  "daily_lists": {
+    "2026-05-27": [
+      "JOB_1059", "JOB_1062", "JOB_1063", "JOB_1089", "JOB_1079",
+      "JOB_1080", "JOB_1092", "JOB_1091", "JOB_1060", "JOB_1071",
+      "JOB_1061", "JOB_1090", "JOB_1098", "JOB_1102", "JOB_1099",
+      "JOB_1095", "JOB_1094", "JOB_1096", "JOB_1103", "JOB_1101"
+    ]
+  }
+}
