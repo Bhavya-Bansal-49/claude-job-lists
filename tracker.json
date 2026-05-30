@@ -1,0 +1,267 @@
+{
+  "profile": {
+    "name": "Bhavya Bansal",
+    "title": "Senior Product Manager",
+    "location_preference": "Austin, TX",
+    "open_to_relocate": ["New York, NY", "San Francisco, CA"],
+    "visa": "H1B",
+    "specializations": ["GenAI", "Agentic AI", "RAG", "LLM", "B2C Marketplace", "FinTech"],
+    "years_experience": 7
+  },
+  "sessions": [
+    {
+      "date": "2026-05-30",
+      "jobs_presented": [
+        "GOOGLE_SPM_GENAI_CLOUD",
+        "GOOGLE_SPM_YT_SAFETY",
+        "META_PPM_GENAI",
+        "ANTHROPIC_SPM_EDLABS",
+        "STRIPE_PM_ML_GENAI",
+        "SCALEAI_PM_ENTERPRISE",
+        "WALMART_SPM_GENAI",
+        "SCHWAB_SR_GENAI_PM",
+        "DELL_SPM_AI_ENG",
+        "ORACLE_SPPM_OCI_GENAI",
+        "ATLASSIAN_PPM_AI",
+        "PAYPAL_LEAD_PM",
+        "VISA_PA_GENAI",
+        "EQUINIX_SPPM",
+        "CVS_SM_PRODUCT",
+        "ACCENTURE_BPO_SM",
+        "WEEDMAPS_STAFF_PM",
+        "INGENIO_SPM_GROWTH",
+        "DELOITTE_DA_PAYMENTS",
+        "SALESFORCE_SPM_RESP_AI"
+      ]
+    }
+  ],
+  "applied": [],
+  "ignored": [],
+  "jobs_db": {
+    "GOOGLE_SPM_GENAI_CLOUD": {
+      "title": "Senior Product Manager, Generative AI",
+      "company": "Google",
+      "team": "Google Cloud",
+      "location": "San Francisco, CA / Austin, TX / New York, NY",
+      "tier": 1,
+      "difficulty": "hard",
+      "apply_url": "https://careers.google.com/jobs/results/141025464255685318-senior-outbound-product-manager/",
+      "comp_estimate": "$208,000 - $300,000 + equity",
+      "date_added": "2026-05-30",
+      "why_fit": "Vertex AI/GenAI platform role. Direct match to your RAG + LLM platform work at Credible and JustAnswer."
+    },
+    "GOOGLE_SPM_YT_SAFETY": {
+      "title": "Senior Product Manager, Generative AI Chat Safety",
+      "company": "Google",
+      "team": "YouTube",
+      "location": "San Francisco, CA",
+      "tier": 1,
+      "difficulty": "hard",
+      "apply_url": "https://careers.google.com/jobs/results/91483671747273414-senior-product-manager/",
+      "comp_estimate": "$200,000 - $290,000 + equity",
+      "date_added": "2026-05-30",
+      "why_fit": "Responsible AI + chat safety for GenAI features. Your Perplexity AI Fellow background and LLM guardrails work at Credible are a strong match."
+    },
+    "META_PPM_GENAI": {
+      "title": "Product Policy Manager, GenAI",
+      "company": "Meta",
+      "team": "GenAI",
+      "location": "Austin, TX",
+      "tier": 1,
+      "difficulty": "hard",
+      "apply_url": "https://www.metacareers.com/",
+      "linkedin_url": "https://www.linkedin.com/jobs/view/product-policy-manager-genai-at-meta-4256217238",
+      "comp_estimate": "$190,000 - $280,000 + equity",
+      "date_added": "2026-05-30",
+      "why_fit": "Austin-based Meta GenAI role. Policy + product intersection aligns with your responsible AI background. Location perfect."
+    },
+    "ANTHROPIC_SPM_EDLABS": {
+      "title": "Senior Product Manager, Education Labs",
+      "company": "Anthropic",
+      "location": "San Francisco, CA / New York, NY",
+      "tier": 1,
+      "difficulty": "hard",
+      "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5183006008",
+      "comp_estimate": "$180,000 - $270,000 + equity",
+      "date_added": "2026-05-30",
+      "why_fit": "Perplexity AI Fellow credential is a direct signal. Your LLM product experience aligns perfectly with Anthropic's product needs."
+    },
+    "STRIPE_PM_ML_GENAI": {
+      "title": "Product Manager, ML Foundations and GenAI",
+      "company": "Stripe",
+      "location": "San Francisco, CA",
+      "tier": 1,
+      "difficulty": "hard",
+      "apply_url": "https://stripe.com/jobs/listing/product-manager-ml-foundations-and-genai/7517535",
+      "comp_estimate": "$185,000 - $275,000 + equity",
+      "date_added": "2026-05-30",
+      "why_fit": "ML platform + GenAI at FinTech scale. Your fintech marketplace work at Credible + ML/data science background are a strong match."
+    },
+    "SCALEAI_PM_ENTERPRISE": {
+      "title": "Product Manager, Enterprise (GenAI Platform)",
+      "company": "Scale AI",
+      "location": "New York, NY",
+      "tier": 1,
+      "difficulty": "hard",
+      "apply_url": "https://www.linkedin.com/jobs/view/product-manager-enterprise-at-scale-ai-3839711434",
+      "comp_estimate": "$140,800 - $230,400",
+      "date_added": "2026-05-30",
+      "why_fit": "GenAI platform for enterprise. Matches your B2B/B2C platform experience and agentic AI work."
+    },
+    "WALMART_SPM_GENAI": {
+      "title": "Senior Product Manager, Gen-AI (Walmart Connect)",
+      "company": "Walmart",
+      "location": "San Bruno, CA / Hoboken, NJ",
+      "tier": 2,
+      "difficulty": "medium",
+      "apply_url": "https://careers.walmart.com/us/jobs/WD2154452-usa-senior-product-manager-gen-ai-walmart-connect",
+      "comp_estimate": "$130,000 - $210,000 + equity",
+      "date_added": "2026-05-30",
+      "why_fit": "GenAI for ad/commerce platform. Your B2C marketplace and ML recommendation work at Udaan and Credible are directly relevant."
+    },
+    "SCHWAB_SR_GENAI_PM": {
+      "title": "Sr. GenAI Product Manager, AI.x – Risk & Compliance",
+      "company": "Charles Schwab",
+      "location": "San Francisco, CA",
+      "tier": 2,
+      "difficulty": "medium",
+      "apply_url": "https://www.schwabjobs.com/job/san-francisco/sr-genai-product-manager-ai-x-risk-management-and-compliance/33727/91126977488",
+      "comp_estimate": "$170,000 - $230,000",
+      "date_added": "2026-05-30",
+      "why_fit": "GenAI for financial risk/compliance. RAG + LLM + fintech trifecta from Credible + JustAnswer is a near-exact match."
+    },
+    "DELL_SPM_AI_ENG": {
+      "title": "Senior Product Manager, AI Engineering",
+      "company": "Dell Technologies",
+      "location": "Austin, TX",
+      "tier": 2,
+      "difficulty": "medium",
+      "apply_url": "https://jobs.dell.com/en/job/hopkinton/senior-product-manager-ai-engineering/375/90043356320",
+      "comp_estimate": "$152,150 - $196,900",
+      "date_added": "2026-05-30",
+      "why_fit": "Austin-based AI engineering PM role at a large tech company. Your ML + NLP + platform background fits well."
+    },
+    "ORACLE_SPPM_OCI_GENAI": {
+      "title": "Senior Principal Product Manager, OCI-GEN AI",
+      "company": "Oracle",
+      "location": "Austin, TX (remote-friendly)",
+      "tier": 2,
+      "difficulty": "medium",
+      "apply_url": "https://www.linkedin.com/jobs/view/senior-principal-product-manager-oci-gen-ai-at-oracle-4208605613",
+      "comp_estimate": "$150,000 - $220,000",
+      "date_added": "2026-05-30",
+      "why_fit": "Cloud GenAI infrastructure PM. Your RAG pipeline architecture knowledge from Credible is relevant to OCI AI services."
+    },
+    "ATLASSIAN_PPM_AI": {
+      "title": "Principal Product Manager, AI Experiences – Central AI",
+      "company": "Atlassian",
+      "location": "San Francisco, CA (remote-eligible)",
+      "tier": 2,
+      "difficulty": "medium",
+      "apply_url": "https://www.linkedin.com/jobs/view/principal-product-manager-ai-experiences-central-ai-at-atlassian-3797565927",
+      "comp_estimate": "$180,000 - $260,000",
+      "date_added": "2026-05-30",
+      "why_fit": "Central AI platform PM for a major B2B SaaS. Your platform-level GenAI thinking and cross-functional stakeholder management are strong fits."
+    },
+    "PAYPAL_LEAD_PM": {
+      "title": "Lead Product Manager – Wallets",
+      "company": "PayPal",
+      "location": "Austin, TX",
+      "tier": 2,
+      "difficulty": "medium",
+      "apply_url": "https://to.indeed.com/aayqc74xjgnk",
+      "linkedin_url": "https://www.linkedin.com/jobs/view/lead-product-manager-wallets-at-paypal-4413462529",
+      "comp_estimate": "$160,500 - $262,350",
+      "date_added": "2026-05-30",
+      "why_fit": "Austin-based fintech PM role. Your FinTech marketplace experience at Credible (loans/mortgage) translates well to payments."
+    },
+    "VISA_PA_GENAI": {
+      "title": "Product Analyst – Generative AI Platform",
+      "company": "Visa",
+      "location": "Austin, TX",
+      "tier": 3,
+      "difficulty": "easy-medium",
+      "apply_url": "https://to.indeed.com/aayzsfpl7z66",
+      "comp_estimate": "$110,700 - $171,800",
+      "date_added": "2026-05-30",
+      "why_fit": "GenAI platform role at a global payments brand in Austin. Slightly below SPM level but strong brand and could lead to promotion path. Good fallback."
+    },
+    "EQUINIX_SPPM": {
+      "title": "Senior Principal Product Manager",
+      "company": "Equinix",
+      "location": "Redwood City, CA",
+      "tier": 3,
+      "difficulty": "easy-medium",
+      "apply_url": "https://to.indeed.com/aajrt8qg9cy7",
+      "comp_estimate": "$213,000 - $319,000",
+      "date_added": "2026-05-30",
+      "why_fit": "High comp, infrastructure/cloud focus. Your technical depth in ML/data pipelines differentiates you for infra-adjacent PM roles."
+    },
+    "CVS_SM_PRODUCT": {
+      "title": "Senior Manager, Product (IC)",
+      "company": "CVS Health",
+      "location": "Austin, TX",
+      "tier": 3,
+      "difficulty": "easy-medium",
+      "apply_url": "https://to.indeed.com/aakqr4j9jxdb",
+      "comp_estimate": "$67,900 - $199,144",
+      "date_added": "2026-05-30",
+      "why_fit": "Austin healthcare tech PM. Your healthcare background (Express Scripts + NLP chatbot) is a direct match."
+    },
+    "ACCENTURE_BPO_SM": {
+      "title": "Banking Product Owner Senior Manager",
+      "company": "Accenture",
+      "location": "Austin, TX",
+      "tier": 3,
+      "difficulty": "easy-medium",
+      "apply_url": "https://to.indeed.com/aayr6wz9lb9f",
+      "comp_estimate": "$122,700 - $338,300",
+      "date_added": "2026-05-30",
+      "why_fit": "Banking/fintech product at consulting scale. Your FinTech domain (Credible, loans, mortgage) is relevant. Consulting firms are more accessible entry points."
+    },
+    "WEEDMAPS_STAFF_PM": {
+      "title": "Staff Product Manager",
+      "company": "Weedmaps",
+      "location": "Austin, TX (Hybrid)",
+      "tier": 3,
+      "difficulty": "easy",
+      "apply_url": "https://to.indeed.com/aavvr2zn8zj6",
+      "comp_estimate": "$177,441 - $193,800",
+      "date_added": "2026-05-30",
+      "why_fit": "Staff PM at a B2C marketplace. Direct parallel to JustAnswer + Credible roles. Strong comp for Austin, high probability of interview."
+    },
+    "INGENIO_SPM_GROWTH": {
+      "title": "Senior Product Manager, Growth",
+      "company": "Ingenio (Keen/Psychic Source)",
+      "location": "San Francisco, CA",
+      "tier": 3,
+      "difficulty": "easy",
+      "apply_url": "https://to.indeed.com/aashwrfnxsvn",
+      "comp_estimate": "$175,000 - $200,000",
+      "date_added": "2026-05-30",
+      "why_fit": "Growth PM at a B2C marketplace similar to JustAnswer. Your 20% D30 retention lift + PLG experience is a direct match."
+    },
+    "DELOITTE_DA_PAYMENTS": {
+      "title": "Digital Assets and Payments Product Lead",
+      "company": "Deloitte",
+      "location": "Austin, TX",
+      "tier": 3,
+      "difficulty": "easy-medium",
+      "apply_url": "https://to.indeed.com/aa6gnmynvldz",
+      "comp_estimate": "$128,000 - $252,500",
+      "date_added": "2026-05-30",
+      "why_fit": "FinTech + payments product at Big 4. Your Credible fintech marketplace experience maps well. Consulting orgs have structured hiring and are accessible."
+    },
+    "SALESFORCE_SPM_RESP_AI": {
+      "title": "Senior Product Manager / Product Director, Responsible AI & Tech",
+      "company": "Salesforce",
+      "location": "San Francisco, CA / Remote-eligible",
+      "tier": 2,
+      "difficulty": "medium",
+      "apply_url": "https://www.linkedin.com/jobs/view/senior-product-manager-product-director-responsible-ai-tech-at-salesforce-3741594450",
+      "comp_estimate": "$172,500 - $305,600",
+      "date_added": "2026-05-30",
+      "why_fit": "Responsible AI + LLM product leadership at Salesforce. Your Perplexity AI Fellow + RAG guardrails work is directly relevant."
+    }
+  }
+}
