@@ -1,0 +1,16 @@
+{
+  "last_updated": "2026-07-14",
+  "total_tracked_in_drive": 312,
+  "total_applied": 269,
+  "total_needs_review": 28,
+  "total_assumed_applied": 15,
+  "daily_runs": [
+    {
+      "date": "2026-07-14",
+      "suggested_count": 20,
+      "tier_breakdown": {"tier_1": 5, "tier_2": 9, "tier_3": 6},
+      "location_breakdown": {"austin": 8, "nyc": 4, "sf": 3, "remote": 4, "other": 1},
+      "companies": ["Microsoft", "Meta", "Google", "NVIDIA", "Amazon", "Salesforce", "Amazon Web Services", "Amazon", "Target", "CVS Health", "CVS Health", "Capital One", "Capital One Software", "Google", "PwC", "Cerebre", "Indeed", "Amazon", "Deloitte"]
+    }
+  ]
+}
